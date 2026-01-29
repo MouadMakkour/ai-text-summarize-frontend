@@ -1,0 +1,75 @@
+/* Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+body {
+  background-color: #f5f6f8;
+  color: #333;
+}
+
+/* Layout */
+.container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+
+/* Text */
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Form */
+textarea {
+  width: 100%;
+  min-height: 160px;
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  resize: vertical;
+}
+
+textarea:focus {
+  outline: none;
+  border-color: #000;
+}
+
+/* Button */
+button {
+  width: 100%;
+  margin-top: 16px;
+  padding: 12px;
+  background-color: #000;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Result */
+.result {
+  margin-top: 24px;
+  padding: 16px;
+  background-color: #f0f0f0;
+  border-radius: 6px;
+}
+
+.error {
+  margin-top: 16px;
+  color: red;
+}
